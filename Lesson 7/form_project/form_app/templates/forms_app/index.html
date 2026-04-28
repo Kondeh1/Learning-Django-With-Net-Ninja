@@ -1,0 +1,20 @@
+{%load static%}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="{%static 'styles/styles.css'%}" />
+  </head>
+  <body>
+    <div class="centered-content">
+      <h1>Django Forms</h1>
+      <img src="{%static 'images/logo.png'%}" alt="" class="logo" />
+      <form action="{% url 'contact' %}" method="get">
+        <button type="submit" class="btn">Click to Enter Form</button>
+      </form>
+      <a href="{%url 'new'%}">News</a>
+    </div>
+  </body>
+</html>
